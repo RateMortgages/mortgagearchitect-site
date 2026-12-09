@@ -4,7 +4,7 @@ Website for Jerry DuPaw, Mortgage Architect | Mortgages by Design, at Rate (NMLS
 
 ## Status
 
-Draft. Not live. Pending Rate compliance approval.
+Launch version ready on `draft-site`. Goes live when `draft-site` is merged into `main` and the domain is pointed at GitHub Pages.
 
 - `main` stays empty until the site is approved.
 - `draft-site` holds the working site.
@@ -17,6 +17,5 @@ Draft. Not live. Pending Rate compliance approval.
 
 ## Before launch
 
-- Remove the red "Draft preview" banner from `index.html`.
-- Replace the footer placeholder with the disclosure wording compliance supplies.
+- Banner removed and compliance disclaimer placed (done).
 - Merge `draft-site` into `main`, then point the domain at the site.
