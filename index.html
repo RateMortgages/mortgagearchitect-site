@@ -336,6 +336,26 @@ section.sheet{padding:72px 0;border-bottom:1px solid var(--rule)}
 </section>
 
 <style>
+.rvs{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.rv{margin:0;background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--ink);padding:22px 24px;display:flex;flex-direction:column;gap:16px}
+.rv blockquote{margin:0;font-size:16px;line-height:1.6}
+.rv figcaption{margin-top:auto;display:flex;flex-direction:column;gap:2px}
+.rv figcaption span{font:500 11px/1.6 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--pencil)}
+.rv-note{font-size:13px;color:var(--pencil);margin:22px 0 0;max-width:60em}
+@media (max-width:820px){.rvs{grid-template-columns:1fr}}
+.reviews h2{font-size:clamp(38px,5.5vw,62px);font-weight:800;margin:0 0 26px}
+.reviews .more{display:inline-block;margin-top:26px;font-weight:600}
+</style>
+<section class="sheet reviews" id="reviews">
+  <div class="wrap">
+    <div class="note" style="color:var(--red);margin-bottom:14px">Reviews</div>
+    <h2>What clients say</h2>
+    <div class="rvs"><figure class="rv"><blockquote>Jerry was great to work with! He was able to get my buyer approved for a loan after other lenders told them it couldn't be done and he presented them with a product that allowed us to make the equivalent of a cash offer helping us win a very competitive bidding war and landing my clients their dream house. He was the definition of professional and provided excellent communication to all parties throughout the transaction. Highly recommend!!</blockquote><figcaption><strong>Jennie L.</strong><span>Real estate agent / 5 stars on Google</span></figcaption></figure><figure class="rv"><blockquote>Jerry was great to work with and made the whole home-buying process super easy for us as first-time buyers. The pre-approval process and Rate app were simple to use, and uploading documents was really straightforward. He always answered our questions about taxes, insurance, and monthly payments, and would even send us updated numbers for every house we were interested in so we knew what to expect. He also worked really well with our realtor, which made everything go smoothly and saved us a lot of stress. I’d definitely recommend Jerry to anyone looking to finance a home!</blockquote><figcaption><strong>Carlos S.</strong><span>First-time buyer / 5 stars on Google</span></figcaption></figure><figure class="rv"><blockquote>Jerry was very knowledgeable, and got my loan done in record time after starting more than halfway through the process! He saved the deal.</blockquote><figcaption><strong>Sheila L.</strong><span>Homebuyer / 5 stars on Google</span></figcaption></figure><figure class="rv"><blockquote>All I can say is wow Jerry and his team are amazing. Being a first time home buyer i thought this was going to be a very intimidating process . But it wasn't Jerry and his team took us step by step on what we needed to do and if we had any questions along the way they would respond quickly . I would highly recommend them ..they take the fear out of buying a home</blockquote><figcaption><strong>Rob D.</strong><span>First-time buyer / 5 stars on Google</span></figcaption></figure></div>
+    <p class="rv-note">These are real reviews left by clients and real estate agents on Google. They are shown word for word, with last names shortened for privacy. Individual experiences vary.</p>
+    <a class="more" href="/reviews/">Read more reviews</a>
+  </div>
+</section>
+<style>
 .grp{font:600 13px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--red);margin:34px 0 6px}
 .btn-alt{margin:14px 0 0;font-size:15px;opacity:.9}
 .btn-alt a{color:inherit;text-decoration:underline;text-underline-offset:3px}
@@ -376,7 +396,7 @@ section.sheet{padding:72px 0;border-bottom:1px solid var(--rule)}
         <li>Condo buyers whose financing hit a wall</li>
       </ul>
       <h4>Down payment assistance</h4>
-      <p>A big part of my work is down payment assistance. Many buyers have the income and the credit to own a home. What they are short on is cash. I work with state programs like IHDA in Illinois and with other assistance options, and I check every program a buyer may qualify for before anyone tells them to wait.</p>
+      <p>A big part of my work is down payment assistance. Many buyers have the income and the credit to own a home. What they are short on is cash. I work with state programs like IHDA in Illinois and with national programs such as Chenoa, AccessDPA and EquityAid, so help is not limited to one state. I check every program a buyer may qualify for before anyone tells them to wait.</p>
       <h4>Beyond the standard loan</h4>
       <p>Not every buyer fits the standard box. I work with jumbo loans for higher-priced homes and with Rate Portfolio, our set of alternative income loans. That includes bank statement and 1099 options for self-employed borrowers, asset-based options for retirees and buyers with savings but little paycheck income, and investor loans that qualify on the rental income of the property. From a first home to a seven-figure purchase, the job is the same: design the right loan.</p>
       <h4>How I work</h4>
