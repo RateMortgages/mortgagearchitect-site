@@ -117,38 +117,7 @@ h1,h2,h3{font-family:var(--display);line-height:1;margin:0;text-wrap:balance;tex
 </section>
 
 <style>
-section.sheet{padding:72px 0;border-bottom:1px solid var(--rule)}
-.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 30px;margin-bottom:30px}
-.head h2{font-size:clamp(38px,5.5vw,62px);font-weight:800}
-.head p{margin:0;max-width:30em;color:var(--pencil)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--ink);border-left:1px solid var(--rule)}
-.q{display:block;text-decoration:none;background:var(--card);padding:24px 22px 26px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.q:hover{background:#eaf0f8}
-.q .note{color:var(--red)}
-.q h3{font-size:29px;font-weight:800;margin:10px 0 8px;text-transform:none;line-height:1.05}
-.q p{margin:0;font-size:15.5px;color:var(--pencil)}
-@media (max-width:860px){.grid{grid-template-columns:1fr 1fr}}
-@media (max-width:540px){.grid{grid-template-columns:1fr}}
-</style>
-<section class="sheet" id="problems">
-  <div class="wrap">
-    <div class="head">
-      <h2>What's stopping you?</h2>
-      <p>Pick the one that sounds like you. Each has more than one answer.</p>
-    </div>
-    <div class="grid">
-      <a class="q" href="#articles"><div class="note">Timing</div><h3>"I'm waiting for rates to drop."</h3><p>Waiting has a cost too. See how to weigh the payment against the price.</p></a>
-      <a class="q" href="#articles"><div class="note">Move-up</div><h3>"I have to sell before I buy."</h3><p>That is three different problems. Each one has its own fix.</p></a>
-      <a class="q" href="#articles"><div class="note">Cash</div><h3>"I don't have enough saved."</h3><p>Down payment help may be available. Ask before you wait another year.</p></a>
-      <a class="q" href="#articles"><div class="note">Condos</div><h3>"The condo isn't FHA approved."</h3><p>That does not always end the deal. Single unit approval may be an option.</p></a>
-      <a class="q" href="#articles"><div class="note">Income</div><h3>"My bank already said no."</h3><p>A decline can be a paperwork problem, not a buyer problem.</p></a>
-      <a class="q" href="#articles"><div class="note">Offers</div><h3>"I keep losing to cash buyers."</h3><p>Learn how a financed buyer can write a stronger offer.</p></a>
-    </div>
-  </div>
-</section>
-
-<style>
-.market{background:var(--sheet);color:#fff;border-bottom:0;
+.market{background:var(--sheet);color:#fff;border-bottom:0;border-top:1px solid #7f9cc8;
   background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
   background-size:28px 28px}
 .market .stamp{display:block;color:#b9c9e2;margin-bottom:16px}
@@ -207,6 +176,38 @@ section.sheet{padding:72px 0;border-bottom:1px solid var(--rule)}
     <p class="asof">Market commentary as of December 9, 2026. The federal funds rate is not a mortgage rate. Mortgage rates and market conditions change and may be different by the time you read this. Nothing here is a rate quote or a commitment to lend.</p>
   </div>
 </section>
+
+<style>
+section.sheet{padding:72px 0;border-bottom:1px solid var(--rule)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 30px;margin-bottom:30px}
+.head h2{font-size:clamp(38px,5.5vw,62px);font-weight:800}
+.head p{margin:0;max-width:30em;color:var(--pencil)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--ink);border-left:1px solid var(--rule)}
+.q{display:block;text-decoration:none;background:var(--card);padding:24px 22px 26px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.q:hover{background:#eaf0f8}
+.q .note{color:var(--red)}
+.q h3{font-size:29px;font-weight:800;margin:10px 0 8px;text-transform:none;line-height:1.05}
+.q p{margin:0;font-size:15.5px;color:var(--pencil)}
+@media (max-width:860px){.grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.grid{grid-template-columns:1fr}}
+</style>
+<section class="sheet" id="problems">
+  <div class="wrap">
+    <div class="head">
+      <h2>What's stopping you?</h2>
+      <p>Pick the one that sounds like you. Each has more than one answer.</p>
+    </div>
+    <div class="grid">
+      <a class="q" href="#articles"><div class="note">Timing</div><h3>"I'm waiting for rates to drop."</h3><p>Waiting has a cost too. See how to weigh the payment against the price.</p></a>
+      <a class="q" href="#articles"><div class="note">Move-up</div><h3>"I have to sell before I buy."</h3><p>That is three different problems. Each one has its own fix.</p></a>
+      <a class="q" href="#articles"><div class="note">Cash</div><h3>"I don't have enough saved."</h3><p>Down payment help may be available. Ask before you wait another year.</p></a>
+      <a class="q" href="#articles"><div class="note">Condos</div><h3>"The condo isn't FHA approved."</h3><p>That does not always end the deal. Single unit approval may be an option.</p></a>
+      <a class="q" href="#articles"><div class="note">Income</div><h3>"My bank already said no."</h3><p>A decline can be a paperwork problem, not a buyer problem.</p></a>
+      <a class="q" href="#articles"><div class="note">Offers</div><h3>"I keep losing to cash buyers."</h3><p>Learn how a financed buyer can write a stronger offer.</p></a>
+    </div>
+  </div>
+</section>
+
 
 
 <style>
