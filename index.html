@@ -53,6 +53,7 @@ h1,h2,h3{font-family:var(--display);line-height:1;margin:0;text-wrap:balance;tex
       <img class="rate" src="img/rate-logo.png" alt="Rate" width="92" height="43">
     </div>
     <nav aria-label="Main">
+      <a href="#market">Market update</a>
       <a href="#problems">Buyers</a>
       <a href="#articles">Articles</a>
       <a href="#bootcamp">Realtors</a>
@@ -145,6 +146,60 @@ section.sheet{padding:72px 0;border-bottom:1px solid var(--rule)}
     </div>
   </div>
 </section>
+
+<style>
+.market{background:var(--card)}
+.market .stamp{display:inline-block;border:1px solid var(--ink);padding:5px 10px;margin-bottom:16px}
+.market h2{font-size:clamp(38px,5.8vw,68px);font-weight:800;max-width:16em}
+.market h2 em{font-style:normal;box-shadow:inset 0 -.16em 0 var(--red)}
+.market .lede{font-size:20px;max-width:38em;margin:18px 0 30px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);background:var(--sheet);color:#fff;border:1px solid var(--ink)}
+.tile{padding:22px 20px 24px;border-right:1px dashed #7f9cc8;min-width:0}
+.tile:last-child{border-right:0}
+.tile .note{color:#b9c9e2}
+.tile b{display:block;font:800 clamp(34px,4.2vw,52px)/1 var(--display);margin:10px 0 8px;font-variant-numeric:tabular-nums}
+.tile span{font-size:15px;color:#d7e1f0}
+.mcols{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:36px}
+.mcols h3{font:600 21px/1.3 var(--body);text-transform:none;letter-spacing:0;margin-bottom:8px}
+.mcols p{margin:0 0 14px}
+.watch{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.watch li{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid var(--rule)}
+.watch .note{color:var(--red);padding-top:4px}
+.asof{margin-top:28px;font-size:14px;color:var(--pencil);max-width:70ch}
+@media (max-width:860px){.tiles{grid-template-columns:1fr 1fr}.tile:nth-child(2){border-right:0}.tile:nth-child(-n+2){border-bottom:1px dashed #7f9cc8}.mcols{grid-template-columns:1fr}}
+@media (max-width:480px){.tiles{grid-template-columns:1fr}.tile{border-right:0;border-bottom:1px dashed #7f9cc8}.tile:last-child{border-bottom:0}}
+</style>
+<section class="sheet market" id="market">
+  <div class="wrap">
+    <div class="stamp note">Market update / December 9, 2026</div>
+    <h2>The Fed raised rates. So why did <em>bonds rally?</em></h2>
+    <p class="lede">The Federal Reserve raised its benchmark rate today. Many buyers assume that means mortgage rates jump too. It does not work that way.</p>
+    <div class="tiles">
+      <div class="tile"><div class="note">Fed move</div><b>+0.25%</b><span>A unanimous increase at the December meeting.</span></div>
+      <div class="tile"><div class="note">Fed funds rate</div><b>4.00&ndash;4.25%</b><span>The new target range. This is not a mortgage rate.</span></div>
+      <div class="tile"><div class="note">Fed outlook</div><b>2 more</b><span>Increases projected by Fed officials for 2027.</span></div>
+      <div class="tile"><div class="note">10-year Treasury</div><b>Under 5%</b><span>The yield fell on the day, to about 4.96%.</span></div>
+    </div>
+    <div class="mcols">
+      <div>
+        <h3>A Fed hike is not a mortgage rate hike</h3>
+        <p>The Fed sets a short-term rate for banks. Mortgage rates follow mortgage-backed securities and Treasury yields, along with what investors expect inflation to do.</p>
+        <p>Bonds sold off when the decision came out. Then they recovered during Chair Kevin Warsh's press conference and finished the day stronger. That is why watching the bond market matters as much as watching the Fed.</p>
+      </div>
+      <div>
+        <h3>What to watch next</h3>
+        <ul class="watch">
+          <li><span class="note">Thursday</span><span>The CPI inflation report. It is the next test of today's bond rally.</span></li>
+          <li><span class="note">Cooler</span><span>Lower inflation could help mortgage rates improve.</span></li>
+          <li><span class="note">Hotter</span><span>Higher inflation could put upward pressure on mortgage rates.</span></li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin:30px 0 0"><strong>Buyers and Realtors:</strong> do not make a financing decision off a headline. The right program and timing depend on your situation. <a href="https://www.rate.com/dupaw">Review your options with Jerry</a> or call 847-815-5628.</p>
+    <p class="asof">Market commentary as of December 9, 2026. The federal funds rate is not a mortgage rate. Mortgage rates and market conditions change and may be different by the time you read this. Nothing here is a rate quote or a commitment to lend.</p>
+  </div>
+</section>
+
 
 <style>
 .list{border-top:2px solid var(--ink)}
