@@ -148,30 +148,34 @@ section.sheet{padding:72px 0;border-bottom:1px solid var(--rule)}
 </section>
 
 <style>
-.market{background:var(--card)}
-.market .stamp{display:inline-block;border:1px solid var(--ink);padding:5px 10px;margin-bottom:16px}
-.market h2{font-size:clamp(38px,5.8vw,68px);font-weight:800;max-width:16em}
+.market{background:var(--sheet);color:#fff;border-bottom:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:28px 28px}
+.market .stamp{display:block;color:#b9c9e2;margin-bottom:16px}
+.market h2{font-size:clamp(44px,7vw,88px);font-weight:800;max-width:14em}
 .market h2 em{font-style:normal;box-shadow:inset 0 -.16em 0 var(--red)}
-.market .lede{font-size:20px;max-width:38em;margin:18px 0 30px}
-.tiles{display:grid;grid-template-columns:repeat(4,1fr);background:var(--sheet);color:#fff;border:1px solid var(--ink)}
-.tile{padding:22px 20px 24px;border-right:1px dashed #7f9cc8;min-width:0}
+.market .lede{font-size:19px;max-width:36em;margin:22px 0 32px;color:#d7e1f0}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #7f9cc8;background:rgba(16,35,63,.35)}
+.tile{padding:20px 18px 22px;border-right:1px dashed #7f9cc8;min-width:0}
 .tile:last-child{border-right:0}
 .tile .note{color:#b9c9e2}
-.tile b{display:block;font:800 clamp(34px,4.2vw,52px)/1 var(--display);margin:10px 0 8px;font-variant-numeric:tabular-nums}
+.tile b{display:block;font:800 clamp(38px,4.6vw,58px)/1 var(--display);margin:10px 0 8px;font-variant-numeric:tabular-nums;letter-spacing:.01em}
 .tile span{font-size:15px;color:#d7e1f0}
-.mcols{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:36px}
-.mcols h3{font:600 21px/1.3 var(--body);text-transform:none;letter-spacing:0;margin-bottom:8px}
-.mcols p{margin:0 0 14px}
-.watch{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
-.watch li{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid var(--rule)}
-.watch .note{color:var(--red);padding-top:4px}
-.asof{margin-top:28px;font-size:14px;color:var(--pencil);max-width:70ch}
+.mcols{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:40px}
+.mcols h3{font:800 28px/1.1 var(--display);letter-spacing:.03em;margin-bottom:10px}
+.mcols p{margin:0 0 14px;color:#d7e1f0}
+.watch{list-style:none;margin:0;padding:0;border-top:1px solid #7f9cc8}
+.watch li{display:grid;grid-template-columns:96px 1fr;gap:14px;padding:13px 0;border-bottom:1px dashed #7f9cc8;color:#d7e1f0}
+.watch .note{color:#fff;padding-top:4px}
+.market .act{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:34px}
+.market .act p{margin:0;max-width:34em;color:#d7e1f0}
+.asof{margin-top:28px;padding-top:14px;border-top:1px solid #7f9cc8;font:400 12px/1.6 var(--mono);color:#b9c9e2;max-width:none}
 @media (max-width:860px){.tiles{grid-template-columns:1fr 1fr}.tile:nth-child(2){border-right:0}.tile:nth-child(-n+2){border-bottom:1px dashed #7f9cc8}.mcols{grid-template-columns:1fr}}
 @media (max-width:480px){.tiles{grid-template-columns:1fr}.tile{border-right:0;border-bottom:1px dashed #7f9cc8}.tile:last-child{border-bottom:0}}
 </style>
 <section class="sheet market" id="market">
   <div class="wrap">
-    <div class="stamp note">Market update / December 9, 2026</div>
+    <div class="stamp note">Sheet M-1 / Market update / December 9, 2026</div>
     <h2>The Fed raised rates. So why did <em>bonds rally?</em></h2>
     <p class="lede">The Federal Reserve raised its benchmark rate today. Many buyers assume that means mortgage rates jump too. It does not work that way.</p>
     <div class="tiles">
@@ -195,7 +199,11 @@ section.sheet{padding:72px 0;border-bottom:1px solid var(--rule)}
         </ul>
       </div>
     </div>
-    <p style="margin:30px 0 0"><strong>Buyers and Realtors:</strong> do not make a financing decision off a headline. The right program and timing depend on your situation. <a href="https://www.rate.com/dupaw">Review your options with Jerry</a> or call 847-815-5628.</p>
+    <div class="act">
+      <p><strong>Buyers and Realtors:</strong> do not make a financing decision off a headline. The right program and timing depend on your situation.</p>
+      <a class="btn" href="https://www.rate.com/dupaw">Review your options</a>
+      <a class="btn ghost" href="tel:+18478155628">Call 847-815-5628</a>
+    </div>
     <p class="asof">Market commentary as of December 9, 2026. The federal funds rate is not a mortgage rate. Mortgage rates and market conditions change and may be different by the time you read this. Nothing here is a rate quote or a commitment to lend.</p>
   </div>
 </section>
