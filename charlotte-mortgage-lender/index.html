@@ -152,6 +152,9 @@ section.sheet{padding:72px 0;border-bottom:1px solid var(--rule)}
 .contact .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
 .contact h2{font-size:clamp(38px,5.5vw,62px);font-weight:800}
 .contact p{margin:10px 0 0;color:var(--pencil)}
+.contact .me{display:flex;align-items:center;gap:22px}
+.contact .me img{width:120px;height:120px;object-fit:cover;border:1px solid #c9d2e0;flex:none}
+@media (max-width:540px){.contact .me img{width:84px;height:84px}}
 footer{background:var(--sheet);color:#b9c9e2;padding:36px 0 44px;font-size:14px}
 footer .wrap{display:grid;grid-template-columns:1fr 1.4fr;gap:30px}
 footer strong{color:#fff}
@@ -162,9 +165,12 @@ div.row h3{color:var(--pencil)}
 </style>
 <section class="sheet contact" id="contact">
   <div class="wrap">
-    <div>
+    <div class="me">
+      <img src="/img/jerry-headshot-color.jpg" alt="Jerry DuPaw, Producing Branch Manager at Rate" width="120" height="120" loading="lazy">
+      <div>
       <h2>Let's draw up your plan.</h2>
       <p>Call Sheila at 847-815-5626, or call or text Jerry at 847-815-5628.</p>
+    </div>
     </div>
     <div class="cta">
       <a class="btn" href="https://apply.rate.com/?emp-id=15900">Apply with Sheila</a>
