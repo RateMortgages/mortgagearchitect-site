@@ -51,7 +51,8 @@ h1,h2,h3{font-family:var(--display);line-height:1;margin:0;text-wrap:balance;tex
 <!-- Meta Pixel -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','426692664721883');fbq('track','PageView');
+fbq('init','426692664721883');fbq('track','PageView');fbq('track','ViewContent');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');if(/^(tel:|sms:|mailto:)/.test(h))fbq('track','Contact');else if(/rate\.com|ratemortgages\.ai/.test(h))fbq('track','Lead');});
 </script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=426692664721883&amp;ev=PageView&amp;noscript=1"></noscript>
 <!-- End Meta Pixel -->
