@@ -52,7 +52,7 @@ h1,h2,h3{font-family:var(--display);line-height:1;margin:0;text-wrap:balance;tex
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init','426692664721883');fbq('track','PageView');fbq('track','ViewContent');
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');if(/^(tel:|sms:|mailto:)/.test(h))fbq('track','Contact');else if(/rate\.com|ratemortgages\.ai/.test(h))fbq('track','Lead');});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');if(/^(tel:|sms:|mailto:)/.test(h))fbq('track','Contact');else if(/rate\.com|ratemortgages\.ai|sites\.totalexpert\.net/.test(h))fbq('track','Lead');});
 </script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=426692664721883&amp;ev=PageView&amp;noscript=1"></noscript>
 <!-- End Meta Pixel -->
@@ -182,9 +182,9 @@ section.sheet{padding:72px 0;border-bottom:1px solid var(--rule)}
         <p id="r-extra" hidden></p>
         <p><strong>Next step:</strong> let me run your numbers. Fifteen minutes shows whether this fits or a different one does.</p>
         <div class="cta">
-          <a class="btn" id="r-sms" href="sms:+18478155628">Text Jerry my result</a>
+          <a class="btn" href="https://sites.totalexpert.net/buy-now-sell-later-43913">Send me my plan</a>
+          <a class="btn ghost" id="r-sms" href="sms:+18478155628">Text Jerry my result</a>
           <a class="btn ghost" href="tel:+18478155628">Call 847-815-5628</a>
-          <a class="btn ghost" href="https://www.rate.com/dupaw">Start with Jerry at Rate</a>
         </div>
         <p class="hint" style="margin-top:14px">This is a starting point, not a loan approval.</p>
       </div>
